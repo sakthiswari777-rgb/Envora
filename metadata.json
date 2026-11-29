@@ -1,0 +1,6 @@
+{
+  "name": "TerraWatch Environmental Intelligence Platform",
+  "description": "Location-specific environmental monitoring and disaster risk intelligence platform for Mumbai, Kerala, and Chennai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
